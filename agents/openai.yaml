@@ -1,4 +1,4 @@
 interface:
-  display_name: "Blender CLI Modeling"
-  short_description: "Verified headless Blender modeling and rendering"
-  default_prompt: "Use $blender-cli-modeling to create and verify a Blender scene from the command line."
+  display_name: "Blender CLI + MCP Modeling"
+  short_description: "Verified Blender CLI and MCP scene workflows"
+  default_prompt: "Use $blender-cli-modeling to choose Blender CLI or MCP, then create and verify a Blender scene."
