@@ -86,6 +86,8 @@ SKILL_DIR="$HOME/.codex/skills/blender-cli-modeling"
 export BLENDER_CLI_BIN="/absolute/path/to/Blender.app/Contents/MacOS/Blender"
 ```
 
+如果 `BLENDER_CLI_BIN` 指向的文件不存在或不可执行，脚本会以状态码 `127` 退出。运行 `unset BLENDER_CLI_BIN` 可恢复自动查找。
+
 ## 标准工作流
 
 1. 检查输入文件和参考图，明确目标对象、不变量与输出路径。
