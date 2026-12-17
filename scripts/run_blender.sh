@@ -4,6 +4,10 @@ set -euo pipefail
 blender_cli_candidates=()
 
 if [[ -n "${BLENDER_CLI_BIN:-}" ]]; then
+  if [[ ! -f "$BLENDER_CLI_BIN" || ! -x "$BLENDER_CLI_BIN" ]]; then
+    print -ru2 -- "BLENDER_CLI_BIN is not an executable file: $BLENDER_CLI_BIN"
+    exit 127
+  fi
   blender_cli_candidates+=("$BLENDER_CLI_BIN")
 fi
 
